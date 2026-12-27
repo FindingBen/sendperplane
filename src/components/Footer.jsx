@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import style from "../style";
 import { shopify, logoText } from "../assets";
 
@@ -44,10 +45,25 @@ const Footer = () => (
       </div>
     </div>
 
-    <div className="w-full flex justify-between items-center md:flex-row flex-col pt-6 border-t-[1px] border-t-[#3F3E45]">
+    <div className="w-full flex justify-between items-center md:flex-row flex-col pt-6 border-t-[1px] border-t-[#3F3E45] gap-3">
       <p className="font-poppins font-normal text-center text-[18px] leading-[27px] text-white">
         Copyright Ⓒ 2026 Sendperplane. All Rights Reserved.
       </p>
+
+      <div className="flex items-center gap-4 md:gap-6">
+        <Link
+          to="/privacy-policy"
+          className="font-poppins font-normal text-[16px] leading-[24px] text-dimWhite hover:text-secondary transition-colors"
+        >
+          Privacy Policy
+        </Link>
+        <Link
+          to="/terms-of-use"
+          className="font-poppins font-normal text-[16px] leading-[24px] text-dimWhite hover:text-secondary transition-colors"
+        >
+          Terms of Use
+        </Link>
+      </div>
 
       {/* <div className="flex flex-row md:mt-0 mt-6">
       {socialMedia.map((social, index) => (
