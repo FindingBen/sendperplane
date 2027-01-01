@@ -1,0 +1,481 @@
+.product-led-page {
+  --product-led-bg: #000412;
+  --product-led-panel: #151530;
+  --product-led-blue: #3563e9;
+  --product-led-accent: #5b87ff;
+  --product-led-muted: #b9bfd3;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--product-led-bg);
+  color: #fff;
+  font-family: Poppins, sans-serif;
+}
+
+.product-led-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-led-page a:hover {
+  color: #a9c0ff;
+}
+
+.product-led-header,
+.product-led-hero,
+.product-led-section,
+.product-led-footer {
+  width: min(100% - 48px, 1200px);
+  margin-inline: auto;
+}
+
+.product-led-header {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.product-led-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.product-led-brand img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.product-led-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.product-led-button {
+  display: inline-flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: var(--product-led-blue);
+  color: #fff;
+  padding: 16px 32px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.product-led-button:hover {
+  background: #4775fa;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+.product-led-button-light {
+  min-height: 46px;
+  padding: 11px 22px;
+  background: #fff;
+  color: #151530 !important;
+  font-size: 14px;
+}
+
+.product-led-button-light:hover {
+  background: #e8edff;
+  color: #151530 !important;
+}
+
+.product-led-mobile-nav {
+  display: none;
+}
+
+.product-led-hero {
+  padding-top: 68px;
+}
+
+.product-led-hero h1 {
+  margin: 0;
+  font-size: clamp(46px, 8vw, 104px);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+}
+
+.product-led-hero h1 span {
+  color: var(--product-led-accent);
+}
+
+.product-led-hero-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.product-led-hero-bottom p,
+.product-led-section-heading p {
+  max-width: 560px;
+  margin: 0;
+  color: var(--product-led-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.product-led-dashboard,
+.product-led-product-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2b3158;
+  border-radius: 16px;
+}
+
+.product-led-dashboard {
+  margin: 48px 0 104px;
+}
+
+.product-led-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  padding: 80px max(24px, calc((100% - 1152px) / 2));
+  background: var(--product-led-blue);
+}
+
+.product-led-pillars h2 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.product-led-pillars p {
+  max-width: 300px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.product-led-section {
+  padding-top: 104px;
+}
+
+.product-led-section h2,
+.product-led-blog h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+.product-led-section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.product-led-cost {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.4fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.product-led-cost .product-led-section-heading {
+  margin-bottom: 0;
+}
+
+.product-led-use-cases {
+  padding-bottom: 104px;
+}
+
+.product-led-use-cases > h2 {
+  margin-bottom: 40px;
+}
+
+.product-led-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.product-led-cards article {
+  display: flex;
+  min-height: 194px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  border-radius: 16px;
+  background: #fff;
+  color: #151530;
+  padding: 28px;
+}
+
+.product-led-cards p {
+  margin: 0;
+  color: #4a5270;
+}
+
+.product-led-cards .product-led-card-type {
+  color: #2b52c7;
+  font-weight: 600;
+}
+
+.product-led-cards h3 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.product-led-blog {
+  padding-top: 0;
+  padding-bottom: 104px;
+}
+
+.product-led-blog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.product-led-blog h2 {
+  font-size: 28px;
+}
+
+.product-led-blog-heading > a {
+  color: var(--product-led-muted);
+  font-size: 14px;
+}
+
+.product-led-blog-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.product-led-blog-cards a {
+  min-height: 136px;
+  border: 1px solid #2b3158;
+  border-radius: 16px;
+  padding: 28px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.product-led-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 96px 24px;
+  background: var(--product-led-panel);
+  text-align: center;
+}
+
+.product-led-cta h2 {
+  margin: 0;
+  font-size: clamp(34px, 5vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.product-led-cta p {
+  margin: 0;
+  color: var(--product-led-muted);
+  font-size: 17px;
+}
+
+.product-led-cta p a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.product-led-cta > span {
+  color: #9aa2bc;
+  font-size: 14px;
+}
+
+.product-led-footer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+  padding-block: 32px;
+}
+
+.product-led-footer > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 20px;
+  color: var(--product-led-muted);
+  font-size: 14px;
+}
+
+.product-led-footer small {
+  grid-column: 1 / -1;
+  border-top: 1px solid #2b3158;
+  padding-top: 20px;
+  color: var(--product-led-muted);
+}
+
+@media (max-width: 760px) {
+  .product-led-header,
+  .product-led-hero,
+  .product-led-section,
+  .product-led-footer {
+    width: min(100% - 40px, 1200px);
+  }
+
+  .product-led-header {
+    min-height: 80px;
+  }
+
+  .product-led-nav {
+    display: none;
+  }
+
+  .product-led-mobile-nav {
+    position: relative;
+    display: block;
+  }
+
+  .product-led-mobile-nav summary {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1px solid #2b3158;
+    border-radius: 8px;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .product-led-mobile-nav summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .product-led-mobile-nav summary span {
+    width: 18px;
+    height: 2px;
+    background: #fff;
+  }
+
+  .product-led-mobile-nav nav {
+    position: absolute;
+    z-index: 5;
+    top: 52px;
+    right: 0;
+    display: flex;
+    min-width: 190px;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid #2b3158;
+    border-radius: 12px;
+    background: var(--product-led-panel);
+    padding: 18px;
+    box-shadow: 0 16px 40px #0008;
+  }
+
+  .product-led-hero {
+    padding-top: 54px;
+  }
+
+  .product-led-hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .product-led-hero-bottom p,
+  .product-led-section-heading p {
+    font-size: 16px;
+  }
+
+  .product-led-dashboard {
+    margin: 36px 0 72px;
+  }
+
+  .product-led-pillars {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 56px 24px;
+  }
+
+  .product-led-pillars p {
+    max-width: 100%;
+  }
+
+  .product-led-section {
+    padding-top: 72px;
+  }
+
+  .product-led-cost {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .product-led-use-cases {
+    padding-bottom: 72px;
+  }
+
+  .product-led-cards,
+  .product-led-blog-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .product-led-blog {
+    padding-top: 0;
+    padding-bottom: 72px;
+  }
+
+  .product-led-cta {
+    padding: 72px 20px;
+  }
+
+  .product-led-footer {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .product-led-footer > div {
+    justify-content: center;
+  }
+
+  .product-led-footer small {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .product-led-brand {
+    gap: 8px;
+    font-size: 18px;
+  }
+
+  .product-led-brand img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .product-led-blog-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
